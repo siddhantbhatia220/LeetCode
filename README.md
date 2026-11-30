@@ -535,6 +535,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/siddhantbhatia220/LeetCode/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/siddhantbhatia220/LeetCode/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/siddhantbhatia220/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
+| [0207-course-schedule](https://github.com/siddhantbhatia220/LeetCode/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/siddhantbhatia220/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/siddhantbhatia220/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/siddhantbhatia220/LeetCode/tree/master/1267-count-servers-that-communicate) |
@@ -546,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/siddhantbhatia220/LeetCode/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/siddhantbhatia220/LeetCode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0112-path-sum](https://github.com/siddhantbhatia220/LeetCode/tree/master/0112-path-sum) |
+| [0207-course-schedule](https://github.com/siddhantbhatia220/LeetCode/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/siddhantbhatia220/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/siddhantbhatia220/LeetCode/tree/master/0322-coin-change) |
 | [1267-count-servers-that-communicate](https://github.com/siddhantbhatia220/LeetCode/tree/master/1267-count-servers-that-communicate) |
@@ -650,5 +652,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/siddhantbhatia220/LeetCode/tree/master/0207-course-schedule) |
 | [2076-process-restricted-friend-requests](https://github.com/siddhantbhatia220/LeetCode/tree/master/2076-process-restricted-friend-requests) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/siddhantbhatia220/LeetCode/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/siddhantbhatia220/LeetCode/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
