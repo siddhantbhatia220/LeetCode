@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/siddhantbhatia220/LeetCode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/siddhantbhatia220/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/siddhantbhatia220/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3996-even-number-of-knight-moves](https://github.com/siddhantbhatia220/LeetCode/tree/master/3996-even-number-of-knight-moves) |
 ## Binary Search
 |  |
 | ------- |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/siddhantbhatia220/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3871-count-commas-in-range-ii](https://github.com/siddhantbhatia220/LeetCode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/siddhantbhatia220/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3996-even-number-of-knight-moves](https://github.com/siddhantbhatia220/LeetCode/tree/master/3996-even-number-of-knight-moves) |
 ## Recursion
 |  |
 | ------- |
