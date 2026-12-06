@@ -255,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/siddhantbhatia220/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3783-mirror-distance-of-an-integer](https://github.com/siddhantbhatia220/LeetCode/tree/master/3783-mirror-distance-of-an-integer) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/siddhantbhatia220/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3870-count-commas-in-range](https://github.com/siddhantbhatia220/LeetCode/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/siddhantbhatia220/LeetCode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/siddhantbhatia220/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3996-even-number-of-knight-moves](https://github.com/siddhantbhatia220/LeetCode/tree/master/3996-even-number-of-knight-moves) |
