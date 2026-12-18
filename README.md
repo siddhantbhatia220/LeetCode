@@ -261,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2396-strictly-palindromic-number](https://github.com/siddhantbhatia220/LeetCode/tree/master/2396-strictly-palindromic-number) |
 | [2409-count-days-spent-together](https://github.com/siddhantbhatia220/LeetCode/tree/master/2409-count-days-spent-together) |
 | [2413-smallest-even-multiple](https://github.com/siddhantbhatia220/LeetCode/tree/master/2413-smallest-even-multiple) |
+| [2543-check-if-point-is-reachable](https://github.com/siddhantbhatia220/LeetCode/tree/master/2543-check-if-point-is-reachable) |
 | [2652-sum-multiples](https://github.com/siddhantbhatia220/LeetCode/tree/master/2652-sum-multiples) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/siddhantbhatia220/LeetCode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/siddhantbhatia220/LeetCode/tree/master/3232-find-if-digit-game-can-be-won) |
@@ -657,6 +658,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/siddhantbhatia220/LeetCode/tree/master/0204-count-primes) |
 | [2413-smallest-even-multiple](https://github.com/siddhantbhatia220/LeetCode/tree/master/2413-smallest-even-multiple) |
+| [2543-check-if-point-is-reachable](https://github.com/siddhantbhatia220/LeetCode/tree/master/2543-check-if-point-is-reachable) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/siddhantbhatia220/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Primality Test
 |  |
@@ -696,4 +698,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/siddhantbhatia220/LeetCode/tree/master/0207-course-schedule) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2543-check-if-point-is-reachable](https://github.com/siddhantbhatia220/LeetCode/tree/master/2543-check-if-point-is-reachable) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2543-check-if-point-is-reachable](https://github.com/siddhantbhatia220/LeetCode/tree/master/2543-check-if-point-is-reachable) |
 <!---LeetCode Topics End-->
